@@ -1,0 +1,12 @@
+Run each Python file separately using Python 3:
+
+python 01_university_scholarship_allocation.py
+python 02_progressive_electricity_billing.py
+python 03_employee_payroll_and_deductions.py
+python 04_retail_billing_discount_rules.py
+python 05_exam_result_grace_mark_validation.py
+python 06_atm_transaction_simulation.py
+python 07_student_performance_trend_analysis.py
+python 08_advanced_numeric_pattern_generator.py
+python 09_password_policy_validation.py
+python 10_student_marks_matrix_analysis.py
